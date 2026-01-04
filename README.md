@@ -243,7 +243,6 @@ Security issues should be reported privately. Please see [SECURITY.md](SECURITY.
 
 - [ShadowPay Documentation](https://shadowpay.gitbook.io/spaydocs/)
 - [ShadowPay Relayer](https://github.com/shadowpayapp/shadowpay-relayer-rs)
-- [ShadowPay Web](https://github.com/shadowpayapp/shadowpay-web)
 
 ## Support
 
